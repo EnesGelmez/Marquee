@@ -1,0 +1,226 @@
+{
+  "@@locale": "en",
+
+  "appName": "Marquee",
+  "@appName": { "description": "App name" },
+
+  "onboardingTitle1": "Your Cinematic Universe",
+  "@onboardingTitle1": {},
+  "onboardingBody1": "A private space to collect and remember every film and show that moves you.",
+
+  "onboardingTitle2": "Build Your Library",
+  "@onboardingTitle2": {},
+  "onboardingBody2": "Create custom collections. Watched, favorites, mood boards — your rules, your categories.",
+
+  "onboardingTitle3": "Everything in One Place",
+  "@onboardingTitle3": {},
+  "onboardingBody3": "Search millions of titles instantly and keep them organized, beautifully.",
+
+  "getStarted": "Get Started",
+  "@getStarted": {},
+
+  "skip": "Skip",
+  "@skip": {},
+
+  "next": "Next",
+  "@next": {},
+
+  "collections": "Collections",
+  "@collections": {},
+
+  "newCollection": "New Collection",
+  "@newCollection": {},
+
+  "collectionName": "Collection Name",
+  "@collectionName": {},
+
+  "collectionDescription": "Description (optional)",
+  "@collectionDescription": {},
+
+  "create": "Create",
+  "@create": {},
+
+  "cancel": "Cancel",
+  "@cancel": {},
+
+  "delete": "Delete",
+  "@delete": {},
+
+  "edit": "Edit",
+  "@edit": {},
+
+  "save": "Save",
+  "@save": {},
+
+  "items": "{count, plural, =0{Empty} =1{1 title} other{{count} titles}}",
+  "@items": {
+    "placeholders": { "count": { "type": "num", "format": "compact" } }
+  },
+
+  "homeEmptyTitle": "Start Your Library",
+  "@homeEmptyTitle": {},
+
+  "homeEmptyBody": "Create your first collection and begin curating your cinematic universe.",
+  "@homeEmptyBody": {},
+
+  "collectionEmptyTitle": "Nothing here yet",
+  "@collectionEmptyTitle": {},
+
+  "collectionEmptyBody": "Search for movies or shows to add to this collection.",
+  "@collectionEmptyBody": {},
+
+  "addToCollection": "Add to Collection",
+  "@addToCollection": {},
+
+  "removeFromCollection": "Remove",
+  "@removeFromCollection": {},
+
+  "markWatched": "Mark as Watched",
+  "@markWatched": {},
+
+  "markUnwatched": "Mark as Unwatched",
+  "@markUnwatched": {},
+
+  "yourScore": "Your Score",
+  "@yourScore": {},
+
+  "yourNotes": "Your Notes",
+  "@yourNotes": {},
+
+  "notesHint": "What did you think?",
+  "@notesHint": {},
+
+  "search": "Search",
+  "@search": {},
+
+  "searchHint": "Movies, shows, people…",
+  "@searchHint": {},
+
+  "searchEmptyTitle": "Discover Something New",
+  "@searchEmptyTitle": {},
+
+  "searchEmptyBody": "Search across millions of films and TV shows from TMDB.",
+  "@searchEmptyBody": {},
+
+  "noResults": "No results for \"{query}\"",
+  "@noResults": {
+    "placeholders": { "query": { "type": "String" } }
+  },
+
+  "movie": "Movie",
+  "@movie": {},
+
+  "tvShow": "TV Show",
+  "@tvShow": {},
+
+  "director": "Director",
+  "@director": {},
+
+  "creator": "Creator",
+  "@creator": {},
+
+  "cast": "Cast",
+  "@cast": {},
+
+  "genres": "Genres",
+  "@genres": {},
+
+  "overview": "Overview",
+  "@overview": {},
+
+  "runtime": "Runtime",
+  "@runtime": {},
+
+  "seasons": "{count, plural, =1{1 Season} other{{count} Seasons}}",
+  "@seasons": {
+    "placeholders": { "count": { "type": "num" } }
+  },
+
+  "episodes": "{count, plural, =1{1 Episode} other{{count} Episodes}}",
+  "@episodes": {
+    "placeholders": { "count": { "type": "num" } }
+  },
+
+  "settings": "Settings",
+  "@settings": {},
+
+  "appearance": "Appearance",
+  "@appearance": {},
+
+  "theme": "Theme",
+  "@theme": {},
+
+  "themeSystem": "System",
+  "@themeSystem": {},
+
+  "themeLight": "Light",
+  "@themeLight": {},
+
+  "themeDark": "Dark",
+  "@themeDark": {},
+
+  "language": "Language",
+  "@language": {},
+
+  "langEnglish": "English",
+  "@langEnglish": {},
+
+  "langTurkish": "Türkçe",
+  "@langTurkish": {},
+
+  "dataManagement": "Data",
+  "@dataManagement": {},
+
+  "exportLibrary": "Export Library",
+  "@exportLibrary": {},
+
+  "importLibrary": "Import Library",
+  "@importLibrary": {},
+
+  "about": "About",
+  "@about": {},
+
+  "tmdbAttribution": "This product uses the TMDB API but is not endorsed or certified by TMDB.",
+  "@tmdbAttribution": {},
+
+  "version": "Version {version}",
+  "@version": {
+    "placeholders": { "version": { "type": "String" } }
+  },
+
+  "sortBy": "Sort By",
+  "@sortBy": {},
+
+  "sortRecentlyAdded": "Recently Added",
+  "@sortRecentlyAdded": {},
+
+  "sortReleaseDate": "Release Date",
+  "@sortReleaseDate": {},
+
+  "sortRating": "Rating",
+  "@sortRating": {},
+
+  "sortAlphabetical": "Alphabetical",
+  "@sortAlphabetical": {},
+
+  "viewGrid": "Grid",
+  "@viewGrid": {},
+
+  "viewList": "List",
+  "@viewList": {},
+
+  "addedToCollection": "Added to {name}",
+  "@addedToCollection": {
+    "placeholders": { "name": { "type": "String" } }
+  },
+
+  "removedFromCollection": "Removed from {name}",
+  "@removedFromCollection": {
+    "placeholders": { "name": { "type": "String" } }
+  },
+
+  "deleteCollectionConfirm": "Delete \"{name}\"? This won't remove the titles from your library.",
+  "@deleteCollectionConfirm": {
+    "placeholders": { "name": { "type": "String" } }
+  }
+}

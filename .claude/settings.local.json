@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter --version)",
+      "Bash(dart --version)",
+      "Bash(npx react-native *)",
+      "Bash(xcode-select -p)",
+      "Bash(pod --version)",
+      "Bash(brew --version)",
+      "Bash(sw_vers)",
+      "Bash(xcodebuild -version)",
+      "Read(//Applications/**)",
+      "Bash(xcrun simctl *)",
+      "Read(//opt/homebrew/share/flutter/bin/**)",
+      "Read(//opt/pkg/bin/**)",
+      "Bash(gem --version)",
+      "Bash(sed -i '' '/import '\\\\''..\\\\/..\\\\/..\\\\/models\\\\/media_item_model.dart'\\\\'';/d' /Users/enesgelmez/Projects/Marquee/lib/data/datasources/local/collection_items_local_datasource.dart)",
+      "Bash(sed -i '' '/import '\\\\''dart:convert'\\\\'';/d' /Users/enesgelmez/Projects/Marquee/lib/data/models/tmdb/tmdb_media_result.dart)",
+      "Bash(sed -i '' '/import '\\\\''..\\\\/..\\\\/..\\\\/..\\\\/domain\\\\/entities\\\\/collection.dart'\\\\'';/d' /Users/enesgelmez/Projects/Marquee/lib/features/movie_detail/presentation/pages/movie_detail_page.dart)",
+      "Bash(sed -i '' '/import '\\\\''..\\\\/..\\\\/..\\\\/..\\\\/shared\\\\/widgets\\\\/skeleton_loader.dart'\\\\'';/d' /Users/enesgelmez/Projects/Marquee/lib/features/movie_detail/presentation/pages/movie_detail_page.dart)",
+      "Bash(open /Users/enesgelmez/Projects/Marquee/ios/Runner.xcworkspace)",
+      "Bash(open -a Xcode)",
+      "Bash(osascript -e 'tell application \"Xcode\" to activate')",
+      "Bash(/opt/homebrew/bin/flutter analyze *)",
+      "Bash(/opt/homebrew/bin/flutter run *)",
+      "Bash(echo \"Build started in background, PID: $!\")"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "@@locale": "tr",
+
+  "appName": "Marquee",
+
+  "onboardingTitle1": "Sinematik Evrenin",
+  "onboardingBody1": "Her izlediğin filmi ve diziyi kaydettiğin özel bir alan.",
+
+  "onboardingTitle2": "Kütüphenini Oluştur",
+  "onboardingBody2": "Özel koleksiyonlar oluştur. İzlendi, favoriler, ruh hali listeleri — senin kuralların, senin kategorilerin.",
+
+  "onboardingTitle3": "Her Şey Bir Arada",
+  "onboardingBody3": "Milyonlarca filmde anında arama yap ve güzel bir şekilde düzenle.",
+
+  "getStarted": "Başlayalım",
+  "skip": "Geç",
+  "next": "İleri",
+
+  "collections": "Koleksiyonlar",
+  "newCollection": "Yeni Koleksiyon",
+  "collectionName": "Koleksiyon Adı",
+  "collectionDescription": "Açıklama (isteğe bağlı)",
+  "create": "Oluştur",
+  "cancel": "İptal",
+  "delete": "Sil",
+  "edit": "Düzenle",
+  "save": "Kaydet",
+
+  "items": "{count, plural, =0{Boş} =1{1 içerik} other{{count} içerik}}",
+
+  "homeEmptyTitle": "Kütüphenini Başlat",
+  "homeEmptyBody": "İlk koleksiyonunu oluştur ve sinematik evrenini derlemeye başla.",
+
+  "collectionEmptyTitle": "Henüz içerik yok",
+  "collectionEmptyBody": "Bu koleksiyona eklemek için film veya dizi ara.",
+
+  "addToCollection": "Koleksiyona Ekle",
+  "removeFromCollection": "Kaldır",
+  "markWatched": "İzlendi Olarak İşaretle",
+  "markUnwatched": "İzlenmedi Olarak İşaretle",
+  "yourScore": "Puanın",
+  "yourNotes": "Notların",
+  "notesHint": "Ne düşündün?",
+
+  "search": "Ara",
+  "searchHint": "Film, dizi, kişi…",
+  "searchEmptyTitle": "Yeni Bir Şey Keşfet",
+  "searchEmptyBody": "TMDB'den milyonlarca film ve dizide arama yap.",
+
+  "noResults": "\"{query}\" için sonuç bulunamadı",
+
+  "movie": "Film",
+  "tvShow": "Dizi",
+  "director": "Yönetmen",
+  "creator": "Yaratıcı",
+  "cast": "Oyuncular",
+  "genres": "Türler",
+  "overview": "Özet",
+  "runtime": "Süre",
+
+  "seasons": "{count, plural, =1{1 Sezon} other{{count} Sezon}}",
+  "episodes": "{count, plural, =1{1 Bölüm} other{{count} Bölüm}}",
+
+  "settings": "Ayarlar",
+  "appearance": "Görünüm",
+  "theme": "Tema",
+  "themeSystem": "Sistem",
+  "themeLight": "Açık",
+  "themeDark": "Koyu",
+  "language": "Dil",
+  "langEnglish": "English",
+  "langTurkish": "Türkçe",
+  "dataManagement": "Veri",
+  "exportLibrary": "Kütüphaneyi Dışa Aktar",
+  "importLibrary": "Kütüphaneyi İçe Aktar",
+  "about": "Hakkında",
+  "tmdbAttribution": "Bu uygulama TMDB API'sini kullanmaktadır ancak TMDB tarafından onaylanmamıştır.",
+  "version": "Sürüm {version}",
+
+  "sortBy": "Sırala",
+  "sortRecentlyAdded": "Son Eklenen",
+  "sortReleaseDate": "Çıkış Tarihi",
+  "sortRating": "Puan",
+  "sortAlphabetical": "Alfabetik",
+  "viewGrid": "Izgara",
+  "viewList": "Liste",
+
+  "addedToCollection": "{name} koleksiyonuna eklendi",
+  "removedFromCollection": "{name} koleksiyonundan kaldırıldı",
+  "deleteCollectionConfirm": "\"{name}\" silinsin mi? İçerikler kütüphanden kaldırılmaz."
+}
